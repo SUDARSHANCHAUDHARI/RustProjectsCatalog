@@ -2,6 +2,8 @@
 
 Audit date: 2026-08-10
 
+> **Stale:** this audit is dated 2026-08-10 and has not been regenerated. It counts 6 repositories; README.md now lists 7 (skillguardai was added on 2026-10-19), so the figures below are out of date.
+
 ## Summary
 
 - Repositories: 6
