@@ -1,6 +1,6 @@
 # Rust Projects Catalog
 
-Private umbrella catalog for the **6** repositories in the SudarshanTechLabs **Rust Projects** category.
+Private umbrella catalog for the **7** repositories in the SudarshanTechLabs **Rust Projects** category.
 
 ## Repositories
 
@@ -12,6 +12,7 @@ Private umbrella catalog for the **6** repositories in the SudarshanTechLabs **R
 | [RustPlayerBenchAI](https://github.com/SUDARSHANCHAUDHARI/RustPlayerBenchAI) | Rust CLI benchmark reporter for digital signage player profiles with CPU, memory, FPS, dropped-frame metrics, and pass/warn/fail verdicts. | Rust | Public |
 | [RustScreenDiffAI](https://github.com/SUDARSHANCHAUDHARI/RustScreenDiffAI) | Rust CLI screenshot regression tool that compares images pixel-by-pixel and emits pass/fail visual diff reports. | Rust | Public |
 | [RustThreatLensAI](https://github.com/SUDARSHANCHAUDHARI/RustThreatLensAI) | Rust CLI security log analyzer for auth, nginx, and docker logs with brute-force, secret-leak, suspicious-IP, and risk scoring rules. | Rust | Public |
+| [skillguardai](https://github.com/SUDARSHANCHAUDHARI/skillguardai) | SkillGuardAI — static, no-network security scanner for AI-agent skills and plugins | Rust | Public |
 
 ## Catalog policy
 
