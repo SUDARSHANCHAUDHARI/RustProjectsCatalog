@@ -8,9 +8,9 @@ Private umbrella catalog for the **11** repositories in the SudarshanTechLabs **
 |---|---|---|---|
 | [GitShadows](https://github.com/SUDARSHANCHAUDHARI/GitShadows) | Shadow army that grows with your GitHub contributions — Rust CLI, library, and composite GitHub Action. Draws a looping GIF and a still PNG for a profile README. 16 tests. | Rust | Private |
 | [RustCSPGuardian](https://github.com/SUDARSHANCHAUDHARI/RustCSPGuardian) | Rust CLI to check iframe embed compatibility, CSP frame-ancestors, X-Frame-Options, CORS, redirects, and security headers. | Rust | Public |
-| [RustDepRadar](https://github.com/SUDARSHANCHAUDHARI/RustDepRadar) | Find libraries pinned to different versions across your repos, scanning all manifests in parallel. | Rust | Private |
-| [RustDiskReclaimer](https://github.com/SUDARSHANCHAUDHARI/RustDiskReclaimer) | Find regenerable build and dependency folders across your repos and see how much disk they use. | Rust | Private |
-| [RustEnvDoctor](https://github.com/SUDARSHANCHAUDHARI/RustEnvDoctor) | Check that your dev toolchain is installed and report each version, with one small binary. | Rust | Private |
+| [RustDepRadar](https://github.com/SUDARSHANCHAUDHARI/RustDepRadar) | Find libraries pinned to different versions across your repos, scanning all manifests in parallel. | Rust | Public |
+| [RustDiskReclaimer](https://github.com/SUDARSHANCHAUDHARI/RustDiskReclaimer) | Find regenerable build and dependency folders across your repos and see how much disk they use. | Rust | Public |
+| [RustEnvDoctor](https://github.com/SUDARSHANCHAUDHARI/RustEnvDoctor) | Check that your dev toolchain is installed and report each version, with one small binary. | Rust | Public |
 | [RustLogSenseAI](https://github.com/SUDARSHANCHAUDHARI/RustLogSenseAI) | Rust CLI log analyzer for health verdicts, error counts, repeated errors, anomaly detection, terminal output, and JSON reports. | Rust | Public |
 | [RustMarrow](https://github.com/SUDARSHANCHAUDHARI/RustMarrow) | Local-first AI memory agent that pulls GitHub, Gmail, Calendar, and Slack into SQLite and Obsidian, then queries context with Claude. | Rust | Public |
 | [RustPlayerBenchAI](https://github.com/SUDARSHANCHAUDHARI/RustPlayerBenchAI) | Rust CLI benchmark reporter for digital signage player profiles with CPU, memory, FPS, dropped-frame metrics, and pass/warn/fail verdicts. | Rust | Public |
