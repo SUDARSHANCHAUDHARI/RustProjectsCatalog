@@ -2,11 +2,13 @@
 
 Audit date: 2026-12-25
 
+Visibility updated: 2026-12-26
+
 ## Summary
 
 - Repositories: 11
-- Private: 4
-- Public: 7
+- Private: 1
+- Public: 10
 - Archived: 0
 - Root README present: 11/11
 - Local repositories with uncommitted changes: 0/11
